@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "podsworth": { "type": "http", "url": "https://api.podsworth.com/mcp" }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "podsworth",
+  "displayName": "Podsworth",
+  "version": "0.1.0",
+  "description": "Turn recordings into text, clean podcast audio, and take a voice out of music.",
+  "author": { "name": "Podsworth", "email": "support@podsworth.com", "url": "https://podsworth.com" },
+  "homepage": "https://docs.podsworth.com/guides/mcp/",
+  "keywords": ["podcast", "audio", "transcription", "subtitles", "cleanup"],
+  "documentationUrl": "https://docs.podsworth.com/guides/mcp/",
+  "supportUrl": "https://podsworth.com/contact",
+  "privacyPolicyUrl": "https://podsworth.com/privacy",
+  "termsOfServiceUrl": "https://podsworth.com/terms"
+}
